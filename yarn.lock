@@ -175,10 +175,10 @@
     uuid "8.3.2"
     yargs "17.5.1"
 
-"@angular/common@^14.1.0":
-  version "14.2.11"
-  resolved "https://registry.yarnpkg.com/@angular/common/-/common-14.2.11.tgz#3cfa8b6e7670d5b08f243e71d127af0496a8431e"
-  integrity sha512-a5w7lz4SoUzCwSDnuUPnfbEYPA8ufFiXz44mOv48P4uIb78q3rZ/R/EyWD1O3yJPof0o8aPNKpKZzuRDv3Q8ow==
+"@angular/common@^20.3.25":
+  version "20.3.25"
+  resolved "https://registry.yarnpkg.com/@angular/common/-/common-20.3.25.tgz#0f2bd058ec6595cfb4dd6a05601c41cb5cf3cb23"
+  integrity sha512-rnRGcXbjet0DHgkRL4Dqxk21G2T4UypVfiTV/fay58H8w9U89PJ1L6gRmk8B/uyfpii/9r23cBwnpcguQykxYw==
   dependencies:
     tslib "^2.3.0"
 
